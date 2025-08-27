@@ -3,7 +3,6 @@
 This document records all prompts and responses used to build this repository.
 
 - Model(s): OpenAI GPT-5 (Cursor)
-- Dates: 2025-08-26
 
 ## Session 1
 - User prompt: Build a tiny, dependency-free Node.js package generating a 48-bit UUIDv7-style timestamp as 8-char Base64URL with tests, typings, docs, setup, and prompts log. Include known vectors and constraints.
