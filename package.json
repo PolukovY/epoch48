@@ -1,0 +1,26 @@
+{
+  "name": "timestamp48",
+  "version": "1.0.0",
+  "description": "Fast 48-bit UUIDv7-style timestamp encoded as 8-char Base64URL",
+  "main": "timestamp.js",
+  "types": "timestamp.d.ts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/your-repo.git"
+  },
+  "keywords": [
+    "uuidv7",
+    "timestamp",
+    "base64url",
+    "performance"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench.js",
+    "lint": "node -e \"process.exit(0)\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
